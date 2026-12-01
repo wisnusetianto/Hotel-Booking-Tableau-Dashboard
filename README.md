@@ -23,7 +23,7 @@
   1. Do people who book very early cancel more or less? [People who book very early has higher cancellation than last-minute booking. Above 240 lead time has more than 50% cancellation rate, while last-minute booking has 18.2%.
   2. What is the average lead time? [Average of lead time would be 104 days]     
 - Other interesting findings
-  1.  Top countries contributing the most bookings [Top countries with the most bookings are Portugal with 48,588 of bookings, so much more than number 2 and 3 which is United Kindom with 12,129 of bookings and France with 10,415]
+  3.  Top countries contributing the most bookings [Top countries with the most bookings are Portugal with 48,588 of bookings, so much more than number 2 and 3 which is United Kindom with 12,129 of bookings and France with 10,415]
 
 
 ## Recommendations
@@ -34,3 +34,6 @@
 
 ## Dashboard Link
 https://public.tableau.com/app/profile/wisnu.adi7323/viz/HotelBookingDemandAnalysisCancellationRevenueInsights/HotelBookingDashboard
+
+## Author
+Wisnu Setianto
